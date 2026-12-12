@@ -1,6 +1,7 @@
 import { Helmet } from "react-helmet-async";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
+import OutlineBolt from "@/components/OutlineBolt";
 import ProjectCard from "@/components/ProjectCard";
 import { ArrowLeft } from "lucide-react";
 import { Link } from "react-router-dom";
@@ -109,7 +110,8 @@ const Projects = () => {
         <Navbar />
         <main className="pt-24">
           <section className="px-4 md:px-8 lg:px-12 py-4">
-            <div className="rounded-lg border border-border bg-gradient-hero p-6 md:p-10">
+            <div className="relative isolate overflow-hidden rounded-lg border border-border bg-gradient-hero p-6 md:p-10">
+              <OutlineBolt className="right-4 hidden sm:block md:right-12" />
               <Link
                 to="/"
                 className="mb-6 inline-flex items-center gap-2 rounded-full border border-border bg-card px-3.5 py-1.5 text-xs font-bold text-foreground transition-colors hover:border-primary/60 hover:bg-accent hover:text-primary"

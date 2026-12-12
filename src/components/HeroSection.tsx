@@ -1,7 +1,8 @@
-import { Github, Linkedin, Play, BadgeCheck, MapPin, FileText } from "lucide-react";
+import { Github, Linkedin, Play, MapPin, FileText } from "lucide-react";
 import { useState, useEffect } from "react";
 import profileImage from "@/assets/profile.png";
 import catAvatar from "@/assets/cat.jpeg";
+import OutlineBolt from "./OutlineBolt";
 
 const HeroSection = () => {
   const [age, setAge] = useState("0.0000000");
@@ -24,8 +25,9 @@ const HeroSection = () => {
 
   return (
     <section className="px-4 md:px-8 lg:px-12 pt-24 pb-10">
-      <div className="overflow-hidden rounded-lg border border-border bg-gradient-hero px-6 md:px-12 py-12 md:py-16">
-        <div className="flex flex-col-reverse lg:flex-row items-center lg:items-end gap-12 lg:gap-20">
+      <div className="relative isolate overflow-hidden rounded-lg border border-border bg-gradient-hero px-6 md:px-12 py-12 md:py-16">
+        <OutlineBolt className="right-0 hidden xl:block 2xl:right-16" />
+        <div className="relative flex flex-col-reverse lg:flex-row items-center gap-12 lg:gap-20">
           <div className="flex-shrink-0 flex flex-col items-center pb-4">
             <button
               type="button"
@@ -34,17 +36,6 @@ const HeroSection = () => {
               aria-pressed={flipped}
               className="group relative rounded-full [perspective:1200px] focus-visible:outline-none"
             >
-              {/* thin rotating violet line */}
-              <span
-                className="pointer-events-none absolute -inset-[7px] rounded-full p-[2px] animate-[spin_6s_linear_infinite]"
-                style={{
-                  background: "conic-gradient(from 0deg, hsl(var(--primary)), hsl(var(--primary) / 0) 70%)",
-                  WebkitMask: "linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0)",
-                  WebkitMaskComposite: "xor",
-                  mask: "linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0)"
-                }}
-                aria-hidden="true"
-              />
               {/* flip card */}
               <span
                 className={`relative block h-48 w-48 md:h-56 md:w-56 transition-transform duration-700 [transition-timing-function:cubic-bezier(0.22,1,0.36,1)] [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)] ${flipped ? "[transform:rotateY(180deg)]" : ""}`}
@@ -70,22 +61,18 @@ const HeroSection = () => {
             </button>
           </div>
 
-          <div className="flex-1 text-center lg:text-left">
-            <p className="mb-5 inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-[0.18em] text-foreground">
-              <BadgeCheck className="h-4 w-4 text-primary" />
-              Verified Builder
-            </p>
-            <h1 className="mb-5 text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.05] text-foreground">
+          <div className="flex flex-1 flex-col items-center text-center lg:items-start lg:text-left">
+            <h1 className="text-4xl md:text-5xl lg:text-6xl font-extrabold leading-[1.05] text-foreground">
               Aatif Ahmad
             </h1>
-            <p className="mb-4 max-w-2xl font-sans text-base md:text-lg font-normal text-foreground/80 mx-auto lg:mx-0">
+            <p className="mt-4 max-w-2xl font-sans text-base md:text-lg font-normal text-foreground/80">
               SWE - Agentic AI @ ICICI Bank | IITJ’26 | Occasional Hiker
             </p>
-            <p className="mb-9 inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground">
+            <p className="mt-3 inline-flex items-center gap-1.5 text-sm font-semibold text-muted-foreground">
               <MapPin className="h-4 w-4 text-primary" />
               Mumbai, India
             </p>
-            <div className="flex flex-wrap justify-center lg:justify-start gap-3">
+            <div className="mt-8 flex flex-wrap justify-center lg:justify-start gap-3">
               <a
                 href="https://linkedin.com/in/aatifahmad123"
                 target="_blank"
