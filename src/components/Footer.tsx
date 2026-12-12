@@ -1,7 +1,8 @@
-import { Mail, Github, Linkedin, CircleDot, Music, Mountain, Phone } from "lucide-react";
+import { Mail, Github, Linkedin, Music, Mountain, Phone } from "lucide-react";
+import CricketBatIcon from "./CricketBatIcon";
 
 const hobbies = [
-  { name: "Playing Cricket", icon: CircleDot },
+  { name: "Playing Cricket", icon: CricketBatIcon },
   { name: "Listening to Music", icon: Music },
   { name: "Hiking", icon: Mountain },
 ];
