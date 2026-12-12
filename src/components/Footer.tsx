@@ -61,6 +61,13 @@ const Footer = () => {
           ))}
         </div>
 
+        <div
+          className="mt-12 select-none overflow-hidden text-center font-serif text-[clamp(3rem,13vw,10rem)] font-bold leading-[0.85] tracking-[-0.05em] text-transparent [-webkit-text-stroke:1px_hsl(var(--foreground)/0.2)]"
+          aria-hidden="true"
+        >
+          Aatif Ahmad
+        </div>
+
         <div className="mt-8 border-t border-border pt-6">
           <p className="text-xs text-muted-foreground">
             © {new Date().getFullYear()} Aatif Ahmad. Built with React & Tailwind CSS in Mumbai, India.
