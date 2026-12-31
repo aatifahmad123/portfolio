@@ -7,12 +7,30 @@ import { Link } from "react-router-dom";
 
 const curiosities = [
   {
+    title: "Meridian",
+    description:
+      "A brutalist world clock to compare time zones across cities with live time, custom time scrubbing, DST support and day/night indicators.",
+    tech: ["Time Zones"],
+    stats: "🌍 30k+ cities",
+    link: "https://meridian.aatifahmad123.workers.dev/",
+    linkLabel: "Visit site",
+  },
+  {
     title: "Firstpod",
     description: "Curiosity, compiled. Regular posts on software, AI, systems, and the ideas shaping the world.",
     tech: ["Tech Blogs"],
     stats: "✍️ 7 posts so far",
-    link: "https://firstpod-three.vercel.app",
+    link: "https://firstpod.aatifahmad123.workers.dev",
     linkLabel: "Visit Site",
+  },
+  {
+    title: "Marine Drive",
+    description:
+      "Prompted Opus5.6 to create a WebGL 2 simulation of a Marine Drive, Mumbai photograph that recomputes the sun, sky, shadows, sea waves, city lights and stars live for any minute of the day.",
+    tech: ["Shaders"],
+    stats: "18.94393° N, 72.82277° E",
+    link: "https://marine-drive.netlify.app",
+    linkLabel: "Check simulation",
   },
   {
     title: "PixelView",
@@ -21,7 +39,7 @@ const curiosities = [
     note: "Simplifying visual color analysis for designers, developers and students.",
     tech: ["Color formats"],
     stats: "🎨 6 color formats",
-    link: "https://pixelview-six.vercel.app",
+    link: "https://pixelview.aatifahmad123.workers.dev",
     linkLabel: "Visit site",
   },
   {
@@ -38,7 +56,7 @@ const curiosities = [
     description: "Practical guide to Docker for smooth deployments, written for beginners.",
     note: "Just follow the article step by step and get ahead of the rest.",
     tech: ["Medium"],
-    stats: "👏 53 claps",
+    stats: "👏 50+ claps",
     link: "https://medium.com/@aatifahmad123/docker-essentials-ensuring-smooth-deployments-anytime-anywhere-33588bead5cb",
     linkLabel: "Read article",
   },
@@ -47,7 +65,7 @@ const curiosities = [
     description:
       "Minimal task management web app with auth & storage. Features: dark, minimal theme, auth, tasks, deadlines, profile, updates, calendar.",
     tech: ["Supabase"],
-    stats: "👥 17 registered users",
+    stats: "👥 10+ registered users",
     link: "https://planshort-productivity.vercel.app/",
     linkLabel: "Try app",
   },
