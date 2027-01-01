@@ -28,7 +28,7 @@ const curiosities = [
     description:
       "Prompted Opus5.6 to create a WebGL 2 simulation of a Marine Drive, Mumbai photograph that recomputes the sun, sky, shadows, sea waves, city lights and stars live for any minute of the day.",
     tech: ["Shaders"],
-    stats: "18.94393° N, 72.82277° E",
+    stats: "📍 18.94393° N, 72.82277° E",
     link: "https://marine-drive.netlify.app",
     linkLabel: "Check simulation",
   },
@@ -77,16 +77,6 @@ const curiosities = [
     stats: "🏅 Bronze Medal",
     link: "https://www.kaggle.com/code/aatifahmad123/a-fun-google-trends-look-at-cricket-s-fab-four",
     linkLabel: "View notebook",
-  },
-  {
-    title: "Slate Extension",
-    description:
-      "A lightweight Chrome extension for high-quality speech-to-text dictation that works on any website. Download the CRX file from the repository and enjoy the extension!",
-    note: "Coming soon on Chrome Web Store",
-    tech: ["Chrome Extension"],
-    stats: "🎙️ STT model from Groq",
-    link: "https://github.com/aatifahmad123/slate",
-    linkLabel: "View repository",
   },
 ];
 

@@ -48,7 +48,7 @@ const HeroSection = () => {
                 </span>
               </span>
               {/* age banner, overlapping the frame */}
-              <span className="absolute -bottom-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-card px-3 py-1 shadow-md">
+              <span className="absolute -bottom-4 left-1/2 z-10 flex -translate-x-1/2 items-center gap-1.5 whitespace-nowrap rounded-full border border-border bg-card px-3 py-1 shadow-xs">
                 <span className="flex h-3 items-end gap-[2px]">
                   <span className="block w-[3px] bg-primary animate-equalize" style={{ height: "100%", animationDelay: "0ms" }} />
                   <span className="block w-[3px] bg-primary animate-equalize" style={{ height: "100%", animationDelay: "200ms" }} />
